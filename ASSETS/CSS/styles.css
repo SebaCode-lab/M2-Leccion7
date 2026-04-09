@@ -1,0 +1,26 @@
+/*ARCHIVO DE ESTILOS CSS*/
+
+html body{
+    background-color: #2976be;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: rgb(55, 196, 206);
+    text-align: center;
+    margin-top: 20px;
+}
+
+h3{
+    color: aquamarine;
+    margin-top: 20px;
+}
+
+/* Clase para la lista principal */
+html body ul.list-group.main-list {
+    background-color: #4a90e2 !important;
+}
+
+html body ul.list-group.main-list li {
+    background-color: #4a90e2 !important;
+}
